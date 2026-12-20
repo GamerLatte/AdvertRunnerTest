@@ -1,0 +1,20 @@
+[
+  {
+    "Author": "Selune Latte",
+    "Name": "AdvertRunnerTest",
+    "InternalName": "AdvertRunnerTest",
+    "AssemblyVersion": "1.0.2.0",
+    "Description": "Experimental AdvertRunner channel. Requires Lifestream and MacroChain. Use /advrunnertest config.",
+    "Punchline": "Experimental channel, separate from regular AdvertRunner.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "utility"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "RepoUrl": "https://github.com/GamerLatte/AdvertRunnerTest",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/GamerLatte/AdvertRunnerTest/main/packages/1.0.2.0/AdvertRunnerTest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/GamerLatte/AdvertRunnerTest/main/packages/1.0.2.0/AdvertRunnerTest.zip"
+  }
+]
